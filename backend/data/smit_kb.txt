@@ -1,0 +1,74 @@
+Saylani Mass IT Training (SMIT) is a comprehensive vocational training initiative launched by the Saylani Welfare International Trust, a prominent non-governmental organization in Pakistan. Established in 2013, SMIT aims to empower Pakistan's youth by providing free, high-quality IT education across various disciplines. The program has successfully trained over 75,000 students, equipping them with the skills necessary to thrive in the digital economy.
+
+🎓 Courses Offered
+
+SMIT offers a diverse range of courses tailored to different educational backgrounds:
+
+For Matric Graduates:
+
+Web/App Development: Training in front-end and back-end technologies, including HTML5, CSS3, JavaScript, Angular, React, Node.js, and databases like MongoDB.
+
+IT Support: Foundational knowledge in computer hardware, software, networking, and troubleshooting.
+
+UI/UX Design: Principles of user interface and user experience design, focusing on creating user-friendly and visually appealing interfaces.
+
+For Intermediate Graduates:
+
+Artificial Intelligence (AI): Introduction to AI concepts, machine learning algorithms, and their applications.
+
+E-Commerce: Building and managing online businesses, covering topics like online store setup, digital marketing, and customer relationship management.
+
+Digital Marketing: Strategies and techniques for promoting products and services online, including SEO, social media marketing, and content marketing.
+
+Amazon Web Services (AWS): Training in cloud computing services, focusing on AWS tools and services for scalable and flexible cloud solutions.
+
+Fulfillment by Amazon (FBA): Understanding Amazon's FBA program, including product sourcing, listing, and logistics management.
+
+For Undergraduate Graduates:
+
+Cyber Security: Protecting computer systems and networks from cyber threats, covering topics like network security, ethical hacking, and data protection.
+
+Power BI: Data analysis and visualization using Microsoft Power BI, enabling informed decision-making through interactive reports and dashboards.
+
+Cisco Certified Network Associate (CCNA): Networking fundamentals, including IP addressing, routing, and switching.
+
+Robotics: Design and development of robotic systems, integrating hardware and software for automation and control.
+
+🍽️ Free Meal Distribution
+
+In addition to its educational initiatives, Saylani Welfare Trust operates a comprehensive food distribution program aimed at alleviating hunger among Pakistan's underprivileged communities. Through its Dastarkhwan initiative, the organization provides free meals twice daily to thousands of individuals, ensuring that no one goes hungry. This program is particularly beneficial for daily wage earners, laborers, and families facing economic hardships.
+
+Saylani Welfare Trust has established over 100 Dastarkhwan centers across Pakistan, with a significant concentration in Karachi. These centers serve freshly prepared meals to individuals in need, fostering a sense of community and support among the beneficiaries. The organization's commitment to feeding the hungry is a testament to its holistic approach to social welfare, addressing both educational and nutritional needs of the marginalized populations.
+
+📍 Training Centers Across Pakistan
+
+SMIT has established training centers in multiple cities to ensure accessibility for students nationwide:
+
+Karachi: Zaitoon Ashraf IT Park (Head Office)
+
+Faisalabad: Saylani Welfare Trust Zonal Office
+
+Rawalpindi: S-25A, 4th Road, Asghar Mall Scheme
+
+Quetta: Directorate General, Social Welfare Department
+
+Peshawar: SMIT Peshawar, Opposite An’s Deli, University Town
+
+Hyderabad: Saylani Sarfaraz Branch
+
+Islamabad: Specific location details available upon inquiry
+
+📝 Application Process
+
+The application process is designed to be straightforward:
+
+Apply Online: Visit the online application portal at forms.saylaniwelfare.com
+ to fill in personal details and select desired courses and locations.
+
+Download Admit Card: After submission, download and color-print your admit card.
+
+Document Attestation: Visit a designated Saylani Welfare office for attestation of your admit card and original identification documents.
+
+📈 Outcomes and Impact
+
+Graduates of the SMIT program have successfully entered the workforce, securing positions in major tech companies, engaging in freelancing, or starting their own businesses. The program's emphasis on practical learning and real-world problem-solving equips students with the skills necessary to thrive in the digital economy.

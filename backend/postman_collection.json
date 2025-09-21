@@ -1,0 +1,134 @@
+{
+  "info": {
+    "name": "Campus Admin Agent API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Postman collection for testing Campus Admin Agent backend"
+  },
+  "item": [
+    {
+      "name": "Auth - Login",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "const json = pm.response.json();",
+              "pm.collectionVariables.set('ACCESS_TOKEN', json.access_token);"
+            ],
+            "type": "text/javascript"
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{BASE_URL}}/auth/login",
+          "host": ["{{BASE_URL}}"],
+          "path": ["auth", "login"]
+        },
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {"key": "username", "value": "admin"},
+            {"key": "password", "value": "Admin@123"}
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Students - Create",
+      "request": {
+        "method": "POST",
+        "header": [
+          {"key": "Authorization", "value": "Bearer {{ACCESS_TOKEN}}"},
+          {"key": "Content-Type", "value": "application/json"}
+        ],
+        "url": {"raw": "{{BASE_URL}}/students/", "host": ["{{BASE_URL}}"], "path": ["students", ""]},
+        "body": {"mode": "raw", "raw": "{\n  \"name\": \"Alice\",\n  \"department\": \"CS\",\n  \"email\": \"alice@example.com\"\n}"}
+      },
+      "response": []
+    },
+    {
+      "name": "Students - List",
+      "request": {
+        "method": "GET",
+        "header": [{"key": "Authorization", "value": "Bearer {{ACCESS_TOKEN}}"}],
+        "url": {"raw": "{{BASE_URL}}/students/", "host": ["{{BASE_URL}}"], "path": ["students", ""]}
+      },
+      "response": []
+    },
+    {
+      "name": "Students - Get by ID",
+      "request": {
+        "method": "GET",
+        "header": [{"key": "Authorization", "value": "Bearer {{ACCESS_TOKEN}}"}],
+        "url": {"raw": "{{BASE_URL}}/students/{{STUDENT_ID}}", "host": ["{{BASE_URL}}"], "path": ["students", "{{STUDENT_ID}}"]}
+      },
+      "response": []
+    },
+    {
+      "name": "Students - Update",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {"key": "Authorization", "value": "Bearer {{ACCESS_TOKEN}}"},
+          {"key": "Content-Type", "value": "application/json"}
+        ],
+        "url": {"raw": "{{BASE_URL}}/students/{{STUDENT_ID}}", "host": ["{{BASE_URL}}"], "path": ["students", "{{STUDENT_ID}}"]},
+        "body": {"mode": "raw", "raw": "{\n  \"name\": \"Alice Updated\"\n}"}
+      },
+      "response": []
+    },
+    {
+      "name": "Students - Delete",
+      "request": {
+        "method": "DELETE",
+        "header": [{"key": "Authorization", "value": "Bearer {{ACCESS_TOKEN}}"}],
+        "url": {"raw": "{{BASE_URL}}/students/{{STUDENT_ID}}", "host": ["{{BASE_URL}}"], "path": ["students", "{{STUDENT_ID}}"]}
+      },
+      "response": []
+    },
+    {
+      "name": "Analytics - Get",
+      "request": {
+        "method": "GET",
+        "header": [{"key": "Authorization", "value": "Bearer {{ACCESS_TOKEN}}"}],
+        "url": {"raw": "{{BASE_URL}}/analytics/", "host": ["{{BASE_URL}}"], "path": ["analytics", ""]}
+      },
+      "response": []
+    },
+    {
+      "name": "Chat - Sync",
+      "request": {
+        "method": "POST",
+        "header": [
+          {"key": "Authorization", "value": "Bearer {{ACCESS_TOKEN}}"},
+          {"key": "Content-Type", "value": "application/json"}
+        ],
+        "url": {"raw": "{{BASE_URL}}/chat/", "host": ["{{BASE_URL}}"], "path": ["chat", ""]},
+        "body": {"mode": "raw", "raw": "{\n  \"message\": \"Add a student named Bob in CS with email bob@example.com\"\n}"}
+      },
+      "response": []
+    },
+    {
+      "name": "Chat - Stream (SSE)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {"key": "Authorization", "value": "Bearer {{ACCESS_TOKEN}}"},
+          {"key": "Content-Type", "value": "application/json"}
+        ],
+        "url": {"raw": "{{BASE_URL}}/chat/stream", "host": ["{{BASE_URL}}"], "path": ["chat", "stream"]},
+        "body": {"mode": "raw", "raw": "{\n  \"message\": \"List students\"\n}"}
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {"key": "BASE_URL", "value": "http://127.0.0.1:8000"},
+    {"key": "STUDENT_ID", "value": "1"},
+    {"key": "ACCESS_TOKEN", "value": ""}
+  ]
+}
